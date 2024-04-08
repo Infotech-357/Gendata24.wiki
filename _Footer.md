@@ -1,7 +1,10 @@
 Introduction:
+
 Our project aims to develop a comprehensive pipeline for analyzing metagenomic data, with a focus on understanding microbial community structures and their functional dynamics. The pipeline encompasses various stages including reads preprocessing, metagenome assembly, binning, quality assessment, taxonomic identification, functional annotation, and activity analysis.
 
 Reads preprocessing: trimming + quality check (before and after)
+Trimming: Use tools like Trimmomatic or Cutadapt to remove low-quality bases or adapter sequences from the provided reads.
+Quality Check: Before trimming, i am going to use tools like FastQC to assess the quality of the raw reads. After trimming, run FastQC again to ensure that the quality has improved.
 
 ● Metagenome assembly.
 
