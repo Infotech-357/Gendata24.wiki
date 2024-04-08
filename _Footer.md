@@ -8,6 +8,7 @@ Reads preprocessing: trimming + quality check (before and after)
 Integration of trimmed reads into contigs representing the collective genetic material of the microbial community.
 
 ● Binning.
+Partitioning assembled contigs into discrete bins representing individual microbial genomes or species.
 
 ● Quality check of assembly and bins.
 
