@@ -22,3 +22,5 @@ Annotation of genes and genomic features within the assembled contigs and bins. 
 
 ● Analysis of activity (expression level) of different bins
 
+Quantification of gene expression levels to infer the metabolic activity of microbial populations. Correlation of gene expression patterns with environmental conditions or experimental treatments.
+
