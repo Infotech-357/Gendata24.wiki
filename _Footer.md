@@ -18,5 +18,7 @@ Assigning taxonomic identities to the binned sequences through comparative seque
 
 ● Functional annotation
 
+Annotation of genes and genomic features within the assembled contigs and bins. Identification of functional pathways and metabolic potentials of the microbial community.
+
 ● Analysis of activity (expression level) of different bins
 
