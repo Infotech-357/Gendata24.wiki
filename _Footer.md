@@ -1,2 +1,17 @@
 Introduction:
 Our project aims to develop a comprehensive pipeline for analyzing metagenomic data, with a focus on understanding microbial community structures and their functional dynamics. The pipeline encompasses various stages including reads preprocessing, metagenome assembly, binning, quality assessment, taxonomic identification, functional annotation, and activity analysis.
+
+Reads preprocessing: trimming + quality check (before and after)
+
+● Metagenome assembly.
+
+● Binning.
+
+● Quality check of assembly and bins.
+
+● Basic phylogenetic placement of bins (Taxonomic ID).
+
+● Functional annotation
+
+● Analysis of activity (expression level) of different bins
+
