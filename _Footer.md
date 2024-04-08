@@ -14,6 +14,7 @@ Partitioning assembled contigs into discrete bins representing individual microb
 Assessment of assembly quality metrics such as N50, contig coverage, and completeness. Evaluation of binning accuracy and completeness to ensure representative genomic content.
 
 ● Basic phylogenetic placement of bins (Taxonomic ID).
+Assigning taxonomic identities to the binned sequences through comparative sequence analysis against reference databases. Generating phylogenetic trees to visualize the evolutionary relationships among the identified taxa
 
 ● Functional annotation
 
