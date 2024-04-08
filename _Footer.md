@@ -5,6 +5,8 @@ Reads preprocessing: trimming + quality check (before and after)
 
 ● Metagenome assembly.
 
+Integration of trimmed reads into contigs representing the collective genetic material of the microbial community.
+
 ● Binning.
 
 ● Quality check of assembly and bins.
