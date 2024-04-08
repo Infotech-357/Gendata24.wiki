@@ -12,9 +12,7 @@ Quality Check: Before trimming, i am going to use tools like FastQC to assess th
 ● Genome and Metagenome assembly.
 
 Integration of trimmed reads into contigs representing the collective genetic material of the microbial community. Depending on the characteristics of the sequence  reads and the kind of data (DNA, RNA, metagenome...) 
-  on DNA assembly (i am going to use the Flye ,Canu,SOAPdenovo,Spades and Megahit)
-  on RNA assembly (i am going to use the TRinity)
-after doing this  i am going to test the assembly using the QUAST and Mummerplot)
+  on DN
 
 ● Binning.
 After assembling reads coming from metagenomes we end up with a mix of contigs that
