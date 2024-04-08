@@ -1,3 +1,5 @@
+
+[Analysis.docx](https://github.com/Infotech-357/Gendata24/files/14903312/Analysis.docx)
 Introduction:
 
 Our project aims to develop a comprehensive pipeline for analyzing metagenomic data, with a focus on understanding microbial community structures and their functional dynamics. The pipeline encompasses various stages including reads preprocessing, metagenome assembly, binning, quality assessment, taxonomic identification, functional annotation, and activity analysis.
