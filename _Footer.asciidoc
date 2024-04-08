@@ -14,13 +14,13 @@ Quality Check: Before trimming, I am going to use tools like FastQC to assess th
 Integration of trimmed reads into contigs representing the collective genetic material of the microbial community. Depending on the characteristics of the sequence reads and the kind of data (DNA, RNA, metagenome... ) April 9
 
  Binning.
-After assembling reads coming from metagenomes we end up with a mix of contigs that come from the different organisms present in the sample.Binning is the process of classifying those contigs into different organisms to reconstruct their genomes. Metabat is an automated metagenome binning software which integrates empirical probabilistic distances of genome abundance and tetranucleotide frequency, partitioning assembled contigs into discrete bins representing individual microbial genomes or species. April 15 - april 19
+After assembling reads coming from metagenomes we end up with a mix of contigs that come from the different organisms present in the sample.Binning is the process of classifying those contigs into different organisms to reconstruct their genomes. Metabat is an automated metagenome binning software which integrates empirical probabilistic distances of genome abundance and tetranucleotide frequency, partitioning assembled contigs into discrete bins representing individual microbial genomes or species. Metabat(April 15 - april 19)
 
 Quality check of assembly and bins.
-Assessment of assembly quality metrics such as N50, contig coverage, and completeness. Evaluation of binning accuracy and completeness to ensure representative genomic content. Metabat(April 15- april 19)
+Assessment of assembly quality metrics such as N50, contig coverage, and completeness. Evaluation of binning accuracy and completeness to ensure representative genomic content. Quast(April 15- april 19)
 
  Basic phylogenetic placement of bins (Taxonomic ID).
-Assigning taxonomic identities to the binned sequences through comparative sequence analysis against reference databases. Generating phylogenetic trees to visualize the evolutionary relationships among the identified taxa. Quast(April 22 - april 26)
+Assigning taxonomic identities to the binned sequences through comparative sequence analysis against reference databases. Generating phylogenetic trees to visualize the evolutionary relationships among the identified taxa. Phylophlan(April 22 - april 26)
 
  Functional annotation
 
@@ -29,4 +29,4 @@ Annotation of genes and genomic features within the assembled contigs and bins. 
 Analysis of activity (expression level) of different bins.
 
 Quantification of gene expression levels to infer the metabolic activity of microbial populations.
-Correlation of gene expression patterns with environmental conditions or experimental treatments.(Phylophlan May 5 - may 9)
+Correlation of gene expression patterns with environmental conditions or experimental treatments. HTSEQ(May 6-may 10)
