@@ -11,6 +11,7 @@ Integration of trimmed reads into contigs representing the collective genetic ma
 Partitioning assembled contigs into discrete bins representing individual microbial genomes or species.
 
 ● Quality check of assembly and bins.
+Assessment of assembly quality metrics such as N50, contig coverage, and completeness. Evaluation of binning accuracy and completeness to ensure representative genomic content.
 
 ● Basic phylogenetic placement of bins (Taxonomic ID).
 
